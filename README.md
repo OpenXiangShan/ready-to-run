@@ -7,8 +7,8 @@ This repo may be abandoned in feature, as we are trying to provide prebuilt bina
 ## Prebuilt difftest reference libaries
 The single/dual-core NEMU REF and debug libraries use the
 `riscv64-xs-kmhv2-*` configs from NEMU master. They were built at
-[`de1cb67b1a1d1c946ac0e985b869e04470d1719e`](https://github.com/OpenXiangShan/NEMU/commit/de1cb67b1a1d1c946ac0e985b869e04470d1719e)
-by [GitHub Actions run 42984217703](https://github.com/OpenXiangShan/NEMU/actions/runs/42984217703)
+[`940bf3a2398c1d6e3ad3fc8aaf4b8f5717b3e401`](https://github.com/OpenXiangShan/NEMU/commit/940bf3a2398c1d6e3ad3fc8aaf4b8f5717b3e401)
+by [GitHub Actions run 51296995386](https://github.com/OpenXiangShan/NEMU/actions/runs/51296995386)
 in `ghcr.io/openxiangshan/xs-env:ubuntu-20.04`.
 The legacy bitmap library is unchanged; this build has no bitmap artifact.
 
